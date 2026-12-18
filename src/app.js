@@ -1,7 +1,7 @@
 const APP_CONFIG = {
-  title: "Workflow Lab",
-  subtitle: "Interactive simulation for ClickUp tickets, Git branches, and PR merge conflicts.",
-  statusBadge: "Base v1.0",
+  title: "Workflow Lab — Pro Edition",
+  subtitle: "Redesigned team portal for sprint tickets, code reviews, and release checks.",
+  statusBadge: "Indigo Header v2.0",
 };
 
 const initialTickets = [
