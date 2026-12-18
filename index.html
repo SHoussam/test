@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workflow Lab — Git + ClickUp Demo</title>
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="badge" id="status-badge">Base v1.0</div>
+      <h1 id="app-title">Workflow Lab</h1>
+      <p id="app-subtitle">Interactive simulation for ClickUp tickets, Git branches, and PR merge conflicts.</p>
+    </header>
+
+    <main>
+      <section class="card add-task-section">
+        <h2>Add a Simulation Task</h2>
+        <form id="task-form">
+          <input
+            type="text"
+            id="task-input"
+            placeholder="e.g. Review PR for ticket 123m57f9wxg"
+            autocomplete="off"
+          />
+          <button type="submit">Add Task</button>
+        </form>
+      </section>
+
+      <section class="card board-section">
+        <div class="section-header">
+          <h2>Active Tickets</h2>
+          <span class="pill" id="ticket-count">0 tickets</span>
+        </div>
+        <ul id="task-list" class="task-list"></ul>
+      </section>
+
+      <section class="card info-section">
+        <h2>Dev Tools Available</h2>
+        <ul class="tools-list">
+          <li><code>./tools/branch-status.sh</code> — inspect branches, ahead/behind counts, and dirty files</li>
+          <li><code>./tools/check-overlap.sh</code> — detect files that will conflict before merging</li>
+          <li><code>./tools/preview.sh</code> — launch local preview server at <code>http://localhost:4173</code></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Repo: <code>SHoussam/test</code> · ClickUp Space: <code>test</code></p>
+    </footer>
+  </div>
+
+  <script src="src/app.js"></script>
+</body>
+</html>
