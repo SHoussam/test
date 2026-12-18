@@ -4,10 +4,10 @@
   --border: #334155;
   --text: #f8fafc;
   --muted: #94a3b8;
-  --accent: #38bdf8;
-  --accent-hover: #0ea5e9;
-  --badge-bg: rgba(56, 189, 248, 0.15);
-  --badge-text: #7dd3fc;
+  --accent: #34d399;
+  --accent-hover: #10b981;
+  --badge-bg: rgba(52, 211, 153, 0.18);
+  --badge-text: #a7f3d0;
 }
 
 * {

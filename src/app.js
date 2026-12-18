@@ -1,7 +1,7 @@
 const APP_CONFIG = {
-  title: "Workflow Lab",
-  subtitle: "Interactive simulation for ClickUp tickets, Git branches, and PR merge conflicts.",
-  statusBadge: "Base v1.0",
+  title: "Welcome Back, Team!",
+  subtitle: "Sprint workspace ready — review open ClickUp tickets and resolve branch conflicts safely.",
+  statusBadge: "Emerald Sprint Active yesterday",
 };
 
 const initialTickets = [
