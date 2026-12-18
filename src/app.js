@@ -1,7 +1,7 @@
 const APP_CONFIG = {
   title: "Welcome Back, Team!",
   subtitle: "Sprint workspace ready — review open ClickUp tickets and resolve branch conflicts safely.",
-  statusBadge: "Emerald Sprint Active",
+  statusBadge: "Emerald Sprint Active yesterday",
 };
 
 const initialTickets = [
